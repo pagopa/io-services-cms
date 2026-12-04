@@ -33,7 +33,7 @@ jobs:
         startsWith(github.event.release.tag_name, 'io-services-cms-webapp@')
       )
     name: Deploy io-services-cms-webapp
-    uses: pagopa/dx/.github/workflows/release-azure-appsvc-v1.yaml@main
+    uses: pagopa/dx/.github/workflows/release-azure-appsvc-v1.yaml@ff4dd8cb711c5094db5fa09e247f62f25ffdf830 # main
     with:
       environment: app-prod
       resource_group_name: 'io-p-itn-svc-rg-01'
