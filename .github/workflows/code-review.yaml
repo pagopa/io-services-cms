@@ -16,7 +16,7 @@ on:
 
 jobs:
   js_code_review:
-    uses: pagopa/dx/.github/workflows/js_code_review.yaml@main
+    uses: pagopa/dx/.github/workflows/js_code_review.yaml@5b00150144ebe5cfed4c8ca396fbac51ce08a80b # main
     name: Code Review
     secrets: inherit
     permissions:
